@@ -1,0 +1,7 @@
+[package]
+name = "pwntools_rust_pub_crates"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+goblin = "0.10.7"
